@@ -33,6 +33,7 @@ All you need is a browser. Just click and play these games without any distracti
 - [Meowdoku](https://playmeowdoku.com) - `Puzzle` `Logic` - Blends Sudoku-style placement with Minesweeper-like deduction.
 - [Morningwit Daily](https://morningwit.com/daily/) - `Puzzle` `Logic` `Daily` - One Binairo or Star Battle grid a day, same for everyone, layered hints.
 - [Number Route by BrainiLab](https://brainilabgames.com/games/number-route/) - `Puzzle` `Maths` - Keep four numbers in order; choose operators left to right.
+- [ODDLINK](https://www.oddlink.me/) - `Word` `Puzzle` `Daily` - Link two pictures with one word; rarer links score more.
 - [One Step Late](https://arkai.win/games/one-step-late/) - `Puzzle` `Logic` `Daily` - Your shadow repeats each move one turn late; bring both of you home.
 - [OpenTTD](https://pelya.github.io/openttd-touch-webapp/openttd.html) - `Tycoon` `Transportation` - Transporting passengers, minerals and goods via road, rail, water and air.
 - [Pips Hints](https://pipshints.org/) - `Puzzle` `Logic` `Daily` - Daily NYT Pips hints and answers, plus free unlimited domino puzzles.
